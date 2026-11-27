@@ -1,6 +1,6 @@
 # CampusConnect 🎓
 
-A console based Student Management System built using Java and Spring Core.
+A console based Student Details built using Java and Spring Core.
 
 ## Technologies Used
 - Java
